@@ -27,7 +27,7 @@ dependencies = [
     "attrs==26.1.0",
     "click==8.5.1",
     "punq==0.9.0",
-    "boto3==1.44.18",
+    "boto3==1.45.3",
     "sarif_om==1.0.4",
     "jschema_to_python==1.2.3",
 ]
